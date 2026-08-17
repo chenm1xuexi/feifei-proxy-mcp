@@ -1,3 +1,5 @@
+
+
 <div align="center">
     <img src="images/proxy-mcp-logo.png" width="40%" />
     <h1> MCP 传输类型转换服务 </h1>
@@ -107,10 +109,9 @@ docker compose ps 来查看容器启动状态
 <hr/>
 
 ## 客户端接入
-> 这里以 [cherry stdio](https://www.cherry-ai.com/) 作为接入示例
+> 这里以 [cherry studio](https://www.cherry-ai.com/) 作为接入示例
 > 如果未安装，也可自行安装，或者在自己的cline, cursor中添加mcp server 完成使用
 
 ![mcp server配置](images/cherry-studio-mcp-server-fetch.png)
 
 ![mcp server测试](images/fetch-test.png)
-
